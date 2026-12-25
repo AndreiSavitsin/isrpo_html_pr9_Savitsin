@@ -1,0 +1,59 @@
+.main {
+    max-width: 100%;
+    height: 910px;
+    display: flex;
+    justify-content: center;    
+}
+
+.searchCont {
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    width: 80%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    place-items: center;
+    margin-top: 100px;
+}
+
+.searchCont form {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header button {
+    background-color: white;
+    border: none;
+}
+
+.header button:hover {
+    text-decoration: underline;
+}
+
+.header button a {
+    text-decoration: none;
+    color: black;
+}
+
+.searchCont input[type="text"] {
+    border-radius: 10px;
+    background-color: #f5f6fd;
+    border: none;
+    padding: 10px;
+    width: 80%;
+}
+
+.searchCont button {
+    width: 10%;
+    background-color: #5d71dd;
+    border-radius: 10px;
+    color: white;
+    align-items: center;
+    height: 40px;
+
+    margin-right: 50px;
+}

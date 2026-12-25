@@ -1,0 +1,40 @@
+.main {
+    width: 100%;
+    display: flex;
+    justify-content: center;   
+    height: 810px;     
+}
+
+.main div {
+    display: flex;
+    justify-content: center;    
+    flex-direction: column;    
+    width: 20%;
+    place-items: center;
+}
+
+.main div h2 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.main div button {
+    background-color: #eceefb;
+    border-radius: 10px;
+    color: #889ee9;
+    border: none;
+    padding: 10px;
+}
+
+.main div button:hover {
+    background-color: #d3d5e6;
+}
+
+.main div button:active {
+    background-color: #bdbfcf;
+}
+
+.main div button a {
+    color: #889ee9;
+    text-decoration: none;
+}

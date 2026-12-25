@@ -1,0 +1,85 @@
+.main {
+    display: flex;
+    justify-content: space-around;
+    height: 810px;
+    place-items: center;
+}
+
+.contactInfo {
+    padding: 10px;
+}
+
+.telNum {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;    
+}
+
+.location {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;    
+}
+
+.logo img {
+    margin-right: 10px;
+}
+
+.telNum p,
+.location p {
+    color: #5d71dd;
+}
+
+.write {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;   
+    background-color: white; 
+    border-radius: 10px;
+    padding: 30px;  
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    width: 20%;
+}
+
+.write form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.write form input[type="text"],
+.write form input[type="email"],
+.write form input[type="text"],
+.write form button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.mes {
+    height: 50px;
+}
+
+.write form input[type="text"],
+.write form input[type="email"] {
+    border-radius: 10px;
+    background-color: #f5f6fd;
+    border: none;
+    padding: 10px;
+}
+
+.write form button {
+    width: 100%;
+    background-color: #5d71dd;
+    border-radius: 10px;
+    color: white;
+    align-items: center;
+    height: 40px;
+}
+
+.write form button:hover {
+    background-color: #3f51b6;
+}
+
+.write form button:active {
+    background-color: #2c3b8f;
+}
